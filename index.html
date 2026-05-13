@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Portfólio</title>
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Portfólio de Desenvolvedor">
+    <meta property="og:description" content="Projetos e habilidades em desenvolvimento web.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@700&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap Icons (Apenas ícones) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header-container">
+            <div class="logo">MeuPortfólio</div>
+            
+            <!-- Menu Hamburger (CSS Puro) -->
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="menu-label">
+                <i class="bi bi-list"></i>
+            </label>
+
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#sobre" class="nav-link active">Sobre</a></li>
+                    <li><a href="#habilidades" class="nav-link">Habilidades</a></li>
+                    <li><a href="#projetos" class="nav-link">Projetos</a></li>
+                    <li><a href="#contato" class="nav-link">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section id="hero" class="hero">
+            <div class="container hero-content">
+                <h1 class="hero-title">Desenvolvedor Front-end</h1>
+                <p class="hero-description">Construindo interfaces acessíveis, rápidas e responsivas utilizando as melhores tecnologias da web.</p>
+                <a href="#projetos" class="btn-cta">Ver Projetos</a>
+            </div>
+        </section>
+
+        <!-- Sobre Mim -->
+        <section id="sobre" class="section">
+            <div class="container">
+                <h2 class="section-title"><i class="bi bi-person"></i> Sobre Mim</h2>
+                <div class="sobre-layout">
+                    <img src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=400&q=80" alt="Minha foto" class="sobre-img">
+                    <div class="sobre-texto">
+                        <p>Sou um desenvolvedor apaixonado por criar soluções práticas. Tenho experiência em HTML, CSS e JavaScript, sempre buscando escrever código limpo e de fácil manutenção.</p>
+                        <p>Meu foco é a entrega de produtos consistentes e bem estruturados, garantindo uma boa experiência de uso em qualquer dispositivo.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Habilidades -->
+        <section id="habilidades" class="section bg-light">
+            <div class="container">
+                <h2 class="section-title"><i class="bi bi-code-slash"></i> Habilidades</h2>
+                <div class="habilidades-grid">
+                    <div class="habilidade-card">HTML5</div>
+                    <div class="habilidade-card">CSS3 & Flexbox/Grid</div>
+                    <div class="habilidade-card">JavaScript (ES6+)</div>
+                    <div class="habilidade-card">Git & GitHub</div>
+                    <div class="habilidade-card">Design Responsivo</div>
+                    <div class="habilidade-card">Acessibilidade</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projetos -->
+        <section id="projetos" class="section">
+            <div class="container">
+                <h2 class="section-title"><i class="bi bi-laptop"></i> Projetos</h2>
+                <div class="projetos-grid">
+                    <!-- Card Destaque (Ocupa 2 colunas no desktop) -->
+                    <article class="projeto-card destaque">
+                        <div class="projeto-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800&q=80" alt="Projeto 1">
+                        </div>
+                        <div class="projeto-info">
+                            <h3>Dashboard Administrativo</h3>
+                            <p>Interface completa para gestão de dados com gráficos interativos e layout totalmente responsivo.</p>
+                            <a href="#" class="projeto-link">Acessar repositório</a>
+                        </div>
+                    </article>
+
+                    <article class="projeto-card">
+                        <div class="projeto-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1555680202-c86f0e12f086?w=600&q=80" alt="Projeto 2">
+                        </div>
+                        <div class="projeto-info">
+                            <h3>Página Institucional</h3>
+                            <p>Site desenvolvido para uma agência de marketing com foco em performance.</p>
+                            <a href="#" class="projeto-link">Acessar repositório</a>
+                        </div>
+                    </article>
+
+                    <article class="projeto-card">
+                        <div class="projeto-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=600&q=80" alt="Projeto 3">
+                        </div>
+                        <div class="projeto-info">
+                            <h3>App de Tarefas</h3>
+                            <p>Aplicação web para organização diária usando JavaScript puro e LocalStorage.</p>
+                            <a href="#" class="projeto-link">Acessar repositório</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contato -->
+        <section id="contato" class="section bg-light">
+            <div class="container">
+                <h2 class="section-title"><i class="bi bi-envelope"></i> Contato</h2>
+                <form class="contato-form">
+                    <div class="form-group">
+                        <label for="nome">Nome</label>
+                        <input type="text" id="nome" name="nome" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">E-mail</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="mensagem">Mensagem</label>
+                        <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-cta">Enviar Mensagem</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>&copy; 2026 Meu Portfólio. Todos os direitos reservados.</p>
+            <div class="social-links">
+                <a href="#" aria-label="GitHub"><i class="bi bi-github"></i></a>
+                <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                <a href="#" aria-label="E-mail"><i class="bi bi-envelope-fill"></i></a>
+                <a href="#" aria-label="Telefone"><i class="bi bi-telephone-fill"></i></a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
